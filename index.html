@@ -2680,7 +2680,16 @@ img {
 .ph{background:#e6dcc8;display:inline-block}.ph-foto{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:3/4;color:#6b6250;font-size:.85rem}
 
 </style>
-  <!-- Cole aqui o seu pixel / GTM -->
+  <!-- Meta Pixel -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','1874213810699026');
+  fbq('track','PageView');
+  fbq('track','ViewContent',{content_name:'Inglês de uma Folha',value:37.90,currency:'BRL'});
+  document.addEventListener('click',function(e){
+    if(e.target.closest('a[data-buy]'))fbq('track','InitiateCheckout',{content_name:'Inglês de uma Folha',value:37.90,currency:'BRL'});
+  });
+  </script>
 </head>
 <body>
   <!-- ==========================================
